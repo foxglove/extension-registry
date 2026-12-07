@@ -851,5 +851,19 @@
         "ros2",
         "converter"
       ]
+     },
+     {
+        "id": "viniciusgrilo.llm-chat",
+        "name": "LLM Chat",
+        "description": "Chat panel for talking to a language model over ROS String topics",
+        "publisher": "vinicius-grilo",
+        "homepage": "https://github.com/vineef/foxglove-llm-chat-panel",
+        "readme": "https://raw.githubusercontent.com/vineef/foxglove-llm-chat-panel/main/README.md",
+        "changelog": "https://raw.githubusercontent.com/vineef/foxglove-llm-chat-panel/main/CHANGELOG.md",
+        "license": "MIT",
+        "version": "1.0.0",
+        "sha256sum": "62c527b52ba128202b1246d864f49cafedcbf630f931b8b73103c732badc1341",
+        "foxe": "https://github.com/vineef/foxglove-llm-chat-panel/releases/download/1.0.0/viniciusgrilo.llm-chat-1.0.0.foxe",
+        "keywords": ["ros", "ros2", "llm", "chat"]
      }
 ]
