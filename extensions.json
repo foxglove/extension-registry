@@ -851,5 +851,26 @@
         "ros2",
         "converter"
       ]
-     }
+     },
+  {
+    "id": "tier4.ffmpeg-image-transport-schema-converter",
+    "name": "FFmpeg Image Transport Schema Converter",
+    "description": "Converts ffmpeg_image_transport_msgs/FFMPEGPacket to foxglove.CompressedVideo so H.264/H.265/VP9/AV1 streams can be viewed in Foxglove and Lichtblick.",
+    "publisher": "TIER IV, Inc.",
+    "homepage": "https://github.com/tier4/FfmpegImageTransportSchemaConverter",
+    "readme": "https://raw.githubusercontent.com/tier4/FfmpegImageTransportSchemaConverter/main/README.md",
+    "changelog": "https://raw.githubusercontent.com/tier4/FfmpegImageTransportSchemaConverter/main/CHANGELOG.md",
+    "license": "Apache 2.0",
+    "version": "0.1.0",
+    "sha256sum": "65533f3d7ad050d80880fb1036da143c3894b63a96f6c89c655d44008888f396",
+    "foxe": "https://github.com/tier4/FfmpegImageTransportSchemaConverter/releases/download/v0.1.0/tier4.ffmpeg-image-transport-schema-converter-0.1.0.foxe",
+    "keywords": [
+      "ros",
+      "ros2",
+      "ffmpeg",
+      "image_transport",
+      "video",
+      "message-converter"
+    ]
+  }
 ]
