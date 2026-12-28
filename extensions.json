@@ -605,9 +605,9 @@
     "readme": "https://raw.githubusercontent.com/adityakamath/foxglove_extensions/main/button/README.md",
     "changelog": "https://raw.githubusercontent.com/adityakamath/foxglove_extensions/main/button/CHANGELOG.md",
     "license": "Apache-2.0",
-    "version": "0.0.1",
-    "sha256sum": "24fadd7a8e6471be6e0e436a1c64c83a5d3dc06d7b8cc38fbcdbd5424620a489",
-    "foxe": "https://github.com/adityakamath/foxglove_extensions/releases/download/v0.0.1/kamathrobotics.button-0.0.1.foxe",
+    "version": "0.0.2",
+    "sha256sum": "75862f78990273226b49d29ac7b576780623f66e685ae2575a288df94fc79096",
+    "foxe": "https://github.com/adityakamath/foxglove_extensions/releases/download/v0.0.2/kamathrobotics.button-0.0.2.foxe",
     "keywords": [
       "button",
       "control",
